@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FITTER KARMA - HOME</title>
+<style>
+  body { 
+    margin: 0; padding: 0;
+    background-image: url('https://images.unsplash.com/photo-1578926314433-f66f786b4c6f?w=1600&h=900&fit=crop');
+    background-attachment: fixed; background-size: cover; background-color: black; color: white;
+    font-family: Arial, sans-serif; scroll-behavior: smooth;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="2,2 2,28 8,22 14,28 18,24 12,18 18,18" fill="red"/></svg>') 0 0, auto;
+  }
+  * { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="2,2 2,28 8,22 14,28 18,24 12,18 18,18" fill="red"/></svg>') 0 0, auto; }
+
+  .nav-table { background: black; border-bottom: 2px solid red; width: 100%; text-align: center; padding: 15px 0; }
+  .nav-table a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; text-transform: uppercase; font-size: 14px; transition: 0.3s; }
+  .nav-table a:hover { color: red; text-shadow: 0 0 10px red; }
+
+  .section-title { text-align: center; color: red; font-size: 42px; margin: 40px 0; text-shadow: 0 0 15px red; text-transform: uppercase; }
+
+  .content-card { 
+    width: 70%; margin: 20px auto; background-color: rgba(20, 20, 20, 0.9);
+    padding: 30px; border: 2px solid red; border-radius: 15px; text-align: center;
+  }
+
+  img.main-banner { max-width: 100%; height: auto; border: 3px solid red; border-radius: 10px; transition: 0.3s; }
+  img.main-banner:hover { transform: scale(1.02); box-shadow: 0 0 20px red; }
+
+  .timeline { width: 70%; margin: 30px auto; text-align: left; }
+  .timeline-item { border-left: 4px solid red; padding: 20px; margin: 15px 0; background: rgba(0,0,0,0.8); border-radius: 0 10px 10px 0; transition: 0.3s; }
+  .timeline-item:hover { transform: translateX(10px); background: rgba(255,0,0,0.1); }
+  .timeline-year { color: red; font-weight: bold; font-size: 24px; }
+
+  .back-to-top { position: fixed; bottom: 20px; right: 20px; background: red; color: white; width: 45px; height: 45px; border: none; border-radius: 50%; display: none; font-weight: bold; z-index: 1000; }
+  footer { background: rgba(0,0,0,0.95); border-top: 2px solid red; padding: 30px; text-align: center; margin-top: 50px; }
+</style>
+</head>
+<body>
+
+<div class="nav-table">
+  <a href="index.html" style="color: red;">Home</a>
+  <a href="seanpt2.html">Members</a>
+  <a href="seanpt3.html">Albums</a>
+  <a href="seanpt4.html">Lyrics</a>
+</div>
+
+<h1 class="section-title">Fitter Karma</h1>
+<center><p><i>"Ang Pag-ibig ay Kanibalismo (tayo'y magmotor)"</i></p></center>
+
+<div class="content-card">
+  <img class="main-banner" src="https://d2nnykqiaju69u.cloudfront.net/pslife_photos/Maricel_temp/Youngstar/1-2026-Feb-13/fitterkarma%201.jpg">
+  <p style="font-size: 18px; line-height: 1.6; margin-top: 20px;">
+    Fitter Karma is an experimental indie band from the Philippines. Formed by music production students, they are known for their dark, emotional soundscapes and viral hits like "Kanibalismo".
+  </p>
+</div>
+
+<div class="timeline">
+  <h2 style="color: red; text-align: center;">📅 BAND TIMELINE</h2>
+  <div class="timeline-item"><div class="timeline-year">2020</div>Formed as a music production project by students.</div>
+  <div class="timeline-item"><div class="timeline-year">2021</div>Released "Pag-ibig ay Kanibalismo" which changed everything.</div>
+  <div class="timeline-item"><div class="timeline-year">2022</div>Viral success on TikTok and YouTube.</div>
+  <div class="timeline-item"><div class="timeline-year">2023</div>Released "PAKINGGAN MO..." EP.</div>
+</div>
+
+<button class="back-to-top" id="backToTop">↑</button>
+
+<footer>
+  <p>Created by: Sean Marwyn H. Calderon - Section 11 TVL-ICT</p>
+  <div style="margin: 15px 0;">
+    <a href="https://www.youtube.com/@fitterkarma" style="color:red; text-decoration:none; margin:0 10px;">YouTube</a>
+    <a href="https://www.instagram.com/fitterkarma/" style="color:red; text-decoration:none; margin:0 10px;">Instagram</a>
+  </div>
+  <p style="font-size: 12px; color: grey;">© 2026 FITTER KARMA TRIBUTE</p>
+</footer>
+
+<script>
+  const btn = document.getElementById("backToTop");
+  window.onscroll = () => btn.style.display = window.scrollY > 300 ? "block" : "none";
+  btn.onclick = () => window.scrollTo({top: 0, behavior: "smooth"});
+</script>
+</body>
+</html>

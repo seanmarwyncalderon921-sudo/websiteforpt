@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FITTER KARMA - MEMBERS</title>
+<style>
+  body {
+    background-image: url('https://images.unsplash.com/photo-1578926314433-f66f786b4c6f?w=1600&h=900&fit=crop');
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .nav-table { background: black; border-bottom: 2px solid red; width: 100%; text-align: center; padding: 15px 0; }
+  .nav-table a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+  .nav-table a:hover { color: red; text-shadow: 0 0 10px red; }
+
+  .section-title { text-align: center; color: red; font-size: 36px; margin: 40px 0; text-shadow: 0 0 10px red; }
+
+  /* Symmetrical Member Grid */
+  .member-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 Columns for Perfect Symmetry */
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .member-card {
+    background-color: rgba(30, 30, 30, 0.9);
+    border: 2px solid red;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 450px;
+  }
+
+  .member-card:hover { transform: scale(1.03); box-shadow: 0 0 20px red; }
+
+  .member-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid red;
+    border-radius: 50%; /* Symmetrical circle */
+    margin-bottom: 20px;
+  }
+
+  .member-name { color: red; font-size: 22px; font-weight: bold; margin-bottom: 5px; }
+  .member-role { color: white; font-size: 14px; font-style: italic; margin-bottom: 15px; }
+  .member-bio { color: #ccc; font-size: 13px; line-height: 1.6; }
+
+  /* Past Members - Center alignment */
+  .past-members-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto 50px;
+  }
+
+  @media (max-width: 768px) {
+    .member-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="nav-table">
+  <a href="index.html">HOME</a>
+  <a href="seanpt2.html" style="color: red;">MEMBERS</a>
+  <a href="seanpt3.html">ALBUMS</a>
+  <a href="seanpt4.html">LYRICS</a>
+</div>
+
+<h1 class="section-title">Meet the Band</h1>
+
+<div class="member-grid">
+  <div class="member-card">
+    <img class="member-photo" src="https://radar.ph/wp-content/uploads/2025/12/Fitterkarma1.jpg">
+    <div class="member-name">Joao de Leon</div>
+    <div class="member-role">🎤 Lead Vocals / Guitar</div>
+    <div class="member-bio">The creative force behind Fitter Karma. Known for emotional vocal delivery and dark poetic lyrics.</div>
+  </div>
+
+  <div class="member-card">
+    <img class="member-photo" src="https://radar.ph/wp-content/uploads/2025/12/Fitterkarma3.jpg">
+    <div class="member-name">Sophia Miranda</div>
+    <div class="member-role">🎸 Bassist</div>
+    <div class="member-bio">The foundation of the band's sound. Her bass lines create the dark, hypnotic atmosphere.</div>
+  </div>
+
+  <div class="member-card">
+    <img class="member-photo" src="https://www.bing.com/th/id/OIP.-IWq5qa5zMB5A1buLC9wcgHaE8?w=267&h=200&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2">
+    <div class="member-name">Sanders Bayas</div>
+    <div class="member-role">🥁 Drummer</div>
+    <div class="member-bio">The rhythm keeper with precision and power. His drums drive the intense energy.</div>
+  </div>
+
+  <div class="member-card">
+    <img class="member-photo" src="https://theflyinglugaw.com/wp-content/uploads/2025/07/image_2025-07-23_175550266-1024x683.png">
+    <div class="member-name">Mikee Mendoza</div>
+    <div class="member-role">🎸 Lead Guitarist</div>
+    <div class="member-bio">Master of melodic darkness. His guitar work creates haunted soundscapes.</div>
+  </div>
+</div>
+
+<h2 class="section-title">Past Members</h2>
+<div class="past-members-grid">
+  <div class="member-card" style="width: 300px; min-height: 350px;">
+    <img class="member-photo" src="https://tse1.mm.bing.net/th/id/OIP.CB25bRrRf3S9u_XTjRP4iwHaKm?rs=1&pid=ImgDetMain&o=7&rm=3" style="width: 120px; height: 120px;">
+    <div class="member-name">Addy Pantig</div>
+    <div class="member-role">Early Formation</div>
+  </div>
+</div>
+
+</body>
+</html>

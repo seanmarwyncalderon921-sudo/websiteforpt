@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FITTER KARMA - DISCOGRAPHY</title>
+<style>
+  body {
+    background-image: url('https://images.unsplash.com/photo-1578926314433-f66f786b4c6f?w=1600&h=900&fit=crop');
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  /* Symmetrical Navigation */
+  .nav-table {
+    background-color: black;
+    border-collapse: collapse;
+    width: 100%;
+    border-bottom: 2px solid red;
+  }
+  .nav-font { 
+    padding: 15px; 
+    text-align: center; 
+  }
+  .nav-font a { 
+    text-decoration: none; 
+    color: white; 
+    margin: 0 15px; 
+    transition: 0.3s; 
+    font-weight: bold; 
+    text-transform: uppercase;
+    font-size: 14px;
+  }
+  .nav-font a:hover { 
+    text-shadow: 0 0 10px red; 
+    color: red; 
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: clamp(24px, 5vw, 42px);
+    color: red;
+    margin: 40px 0;
+    text-shadow: 0 0 15px red;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  /* Grid System for Perfect Symmetry */
+  .disco-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .album-card {
+    background-color: rgba(20, 20, 20, 0.95);
+    border: 2px solid red;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 520px; /* Fixed height for symmetry */
+  }
+
+  .album-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.6);
+    background-color: rgba(40, 0, 0, 0.3);
+  }
+
+  .album-cover {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid red;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+  }
+
+  .album-card:hover .album-cover {
+    transform: scale(1.05);
+  }
+
+  .album-title { 
+    color: red; 
+    font-size: 20px; 
+    font-weight: bold; 
+    margin-bottom: 10px; 
+    min-height: 50px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .album-info { 
+    color: #aaa; 
+    font-size: 14px; 
+    margin-bottom: 15px; 
+  }
+
+  .album-tracks { 
+    text-align: left; 
+    width: 100%; 
+    font-size: 13px; 
+    color: #eee; 
+    line-height: 1.6;
+    margin-bottom: 15px;
+    flex-grow: 1;
+  }
+
+  .album-link {
+    display: inline-block;
+    width: 80%;
+    color: white;
+    background: red;
+    padding: 10px 0;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    text-transform: uppercase;
+    font-size: 12px;
+  }
+
+  .album-link:hover { 
+    background: white; 
+    color: red; 
+    box-shadow: 0 0 10px white; 
+  }
+
+  .back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: red;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    font-weight: bold;
+    font-size: 20px;
+    z-index: 1000;
+    transition: 0.3s;
+  }
+
+  footer { 
+    background: rgba(0, 0, 0, 0.9); 
+    border-top: 2px solid red; 
+    padding: 40px 20px; 
+    text-align: center; 
+    margin-top: 50px; 
+  }
+
+  @media (max-width: 600px) {
+    .disco-grid { grid-template-columns: 1fr; }
+    .album-card { height: auto; min-height: 450px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="nav-table">
+  <div class="nav-font">
+    <a href="seanpt1.html">Home</a>
+    <a href="seanpt2.html">Members</a>
+    <a href="seanpt3.html" style="color: red;">Albums</a>
+    <a href="seanpt4.html">Lyrics</a>
+  </div>
+</div>
+
+<h1 class="section-title">💿 Official Discography</h1>
+
+<div class="disco-grid">
+  <div class="album-card">
+    <img class="album-cover" src="https://upload.wikimedia.org/wikipedia/en/0/07/Pag-Ibig_ay_Kanibalismo_II_Cover_art.png" alt="Pag-Ibig ay Kanibalismo II">
+    <div class="album-title">Pag-Ibig ay Kanibalismo II</div>
+    <div class="album-info">📅 2025 | 🎵 Single</div>
+    <div class="album-tracks">Latest release from the Fitter Karma project.</div>
+    <a href="#" class="album-link">▶ Play on Spotify</a>
+  </div>
+
+  <div class="album-card">
+    <img class="album-cover" src="https://upload.wikimedia.org/wikipedia/en/a/ac/Kalapastangan_cover_art.png" alt="Kalapastangan">
+    <div class="album-title">Kalapastangan</div>
+    <div class="album-info">📅 2023 | 🎵 Single</div>
+    <div class="album-tracks">A haunting exploration of faith and devotion.</div>
+    <a href="#" class="album-link">▶ Play on Spotify</a>
+  </div>
+
+  <div class="album-card">
+    <img class="album-cover" src="https://images.genius.com/6a34df594be16461b030974efb27489f.554x554x1.jpg" alt="Pag-ibig ay Kanibalismo I">
+    <div class="album-title">Pag-ibig ay Kanibalismo I</div>
+    <div class="album-info">📅 2021 | 🎵 Single</div>
+    <div class="album-tracks">The original track that defined the band's dark sound.</div>
+    <a href="#" class="album-link">▶ Play on Spotify</a>
+  </div>
+
+  <div class="album-card">
+    <img class="album-cover" src="https://images.genius.com/f0ba404bcd49a83a7cdb1288af4c0f79.1000x1000x1.png" alt="Sumpa">
+    <div class="album-title">Sumpa</div>
+    <div class="album-info">📅 2025 | 🎵 Single</div>
+    <div class="album-tracks">An intense track dealing with fate and regret.</div>
+    <a href="#" class="album-link">▶ Play on Spotify</a>
+  </div>
+
+  <div class="album-card">
+    <img class="album-cover" src="https://images.genius.com/f4b839ae557333d88e74a4d8ce738563.1000x1000x1.jpg" alt="Pambihira">
+    <div class="album-title">Pambihira</div>
+    <div class="album-info">📅 2022 | 🎵 Single</div>
+    <div class="album-tracks">Featured track from the early years.</div>
+    <a href="#" class="album-link">▶ Play on Spotify</a>
+  </div>
+
+  <div class="album-card">
+    <img class="album-cover" src="https://images.genius.com/10056cc574ebd0a0debdf3affe13a55c.300x300x1.jpg" alt="Aurora Skies">
+    <div class="album-title">Aurora Skies</div>
+    <div class="album-info">📅 2022 | 🎵 Single</div>
+    <div class="album-tracks">A dreamy and melodic shift in the band's style.</div>
+    <a href="#" class="album-link">▶ Play on Spotify</a>
+  </div>
+</div>
+
+<button class="back-to-top" id="backToTop">↑</button>
+
+<marquee bgcolor="red" direction="left" scrollamount="8">
+  <font color="black" face="Arial"><b>STREAM THE "PAKINGGAN MO..." EP NOW ON ALL PLATFORMS!</b></font>
+</marquee>
+
+<footer>
+  <p>Created by: <a href="https://www.facebook.com/sean.calderon.18" style="color: red; text-decoration: none;">Sean Marwyn H. Calderon</a> - Section 11 TVL-ICT</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a> | 
+    <a href="seanpt2.html">Members</a> | 
+    <a href="seanpt3.html">Albums</a> | 
+    <a href="seanpt4.html">Lyrics</a>
+  </div>
+  <p style="color: grey; font-size: 12px; margin-top: 20px;">© 2026 FITTER KARMA TRIBUTE - All Rights Reserved</p>
+</footer>
+
+<script>
+    const backToTopBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+        if (window.pageYOffset > 300) {
+            backToTopBtn.style.display = "block";
+        } else {
+            backToTopBtn.style.display = "none";
+        }
+    });
+    backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+</script>
+
+</body>
+</html>
